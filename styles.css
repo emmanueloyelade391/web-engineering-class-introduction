@@ -52,7 +52,7 @@ body {
   margin-bottom: 50px; 
 }
 
-.motivation {
+.motivation, .experience {
   text-align: center;
   text-decoration: underline; 
 }
