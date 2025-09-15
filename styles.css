@@ -7,3 +7,10 @@
 body {
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.heading {
+  text-decoration: underline; 
+  text-align: center;
+  margin-bottom: 50px;
+  font-size: 40px; 
+}
