@@ -52,7 +52,11 @@ body {
   margin-bottom: 50px; 
 }
 
-.motivation, .experience {
+.motivation, .experience, .skills {
   text-align: center;
   text-decoration: underline; 
+}
+
+.skill-list {
+  margin-left: 40px;
 }
