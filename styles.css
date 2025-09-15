@@ -34,6 +34,10 @@ body {
   justify-content: center; 
 }
 
+.name-label, .school-label, .major-label {
+  text-decoration: underline;
+}
+
 .name, .school {
   border-right: solid black 3px;
   padding-right: 35px;
