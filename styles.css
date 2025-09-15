@@ -43,7 +43,7 @@ body {
   padding-right: 35px;
 }
 
-.motivation-container, .experience-container {
+.motivation-container, .experience-container, .skills-container {
   border: solid black 3px;
   margin-right: 15px;
   margin-left: 15px;
