@@ -43,6 +43,13 @@ body {
   padding-right: 35px;
 }
 
+.icon {
+  width: 150px;
+  height: 150px;
+  display: block;
+  margin: 0 auto;
+}
+
 .motivation-container, .experience-container, .skills-container {
   border: solid black 3px;
   margin-right: 15px;
